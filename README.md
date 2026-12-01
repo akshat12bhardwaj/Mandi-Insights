@@ -54,8 +54,8 @@ See the [implementation notes](Documentation/Mandi_Insights_Revamp.md) for publi
 Use **Python 3.13** and **Node.js 22.12+ (22.x) or 24+** with Windows PowerShell.
 
 ```powershell
-git clone https://github.com/akshat12bhardwaj/BDA.git
-cd BDA
+git clone https://github.com/akshat12bhardwaj/Mandi-Insights.git
+cd Mandi-Insights
 python -m pip install -r requirements.txt
 npm ci --prefix frontend
 ```
